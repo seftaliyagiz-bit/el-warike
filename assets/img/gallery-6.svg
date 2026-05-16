@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g6" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#f5d27a"/>
+      <stop offset="100%" stop-color="#7a3a2a"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g6)"/>
+  <!-- Chicha morada glass -->
+  <g transform="translate(200 200)">
+    <!-- Glass body -->
+    <path d="M-50 -100 L50 -100 L60 90 L-60 90 Z" fill="#fbf5eb" opacity="0.35" stroke="#fbf5eb" stroke-width="2"/>
+    <!-- Purple drink -->
+    <path d="M-46 -80 L46 -80 L57 85 L-57 85 Z" fill="#5b1e44" opacity="0.92"/>
+    <!-- Highlight -->
+    <rect x="-40" y="-70" width="8" height="140" fill="#a14b6e" opacity="0.4"/>
+    <!-- Ice cubes -->
+    <rect x="-30" y="-70" width="22" height="22" rx="3" fill="#fbf5eb" opacity="0.5" transform="rotate(15 -19 -59)"/>
+    <rect x="0" y="-80" width="22" height="22" rx="3" fill="#fbf5eb" opacity="0.5" transform="rotate(-10 11 -69)"/>
+    <!-- Apple slice -->
+    <path d="M20 -100 Q30 -108 40 -100 L40 -90 L20 -90 Z" fill="#fbf5eb" stroke="#c89766" stroke-width="1"/>
+    <!-- Cinnamon stick -->
+    <rect x="-10" y="-115" width="6" height="30" rx="1.5" fill="#7a3a2a" transform="rotate(20 -7 -100)"/>
+    <!-- Straw -->
+    <rect x="30" y="-130" width="5" height="80" fill="#c44536" transform="rotate(15 32 -90)"/>
+  </g>
+</svg>

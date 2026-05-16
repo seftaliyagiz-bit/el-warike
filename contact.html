@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti & Prenotazioni — El Warike, Ristorante Peruviano a Torino</title>
+  <meta name="description" content="Prenota un tavolo a El Warike, Via Fréjus 52b, Torino. Telefono +39 320 429 7014. Orari, indirizzo e modulo di prenotazione.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.svg" alt="" class="brand-mark">
+      <span>El Warike <span class="brand-tag">Ristorante Peruviano</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menù</a></li>
+      <li><a href="about.html">La nostra storia</a></li>
+      <li><a href="gallery.html">Galleria</a></li>
+      <li><a href="contact.html" class="active">Contatti</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <a href="contact.html" class="active">IT</a>
+        <a href="en/contact.html">EN</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="section-eyebrow">Contatti & Prenotazioni</span>
+      <h1>Vi aspettiamo a tavola.</h1>
+      <span class="divider"></span>
+      <p>Prenotate per telefono o tramite il modulo qui sotto. Per gruppi oltre le 8 persone, vi preghiamo di chiamarci direttamente.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <div>
+          <div class="contact-block">
+            <h3>Indirizzo</h3>
+            <p>Via Fréjus 52b<br>10139 Torino (TO), Italia</p>
+          </div>
+          <div class="contact-block">
+            <h3>Telefono</h3>
+            <p><a href="tel:+393204297014">+39 320 429 7014</a></p>
+          </div>
+          <div class="contact-block">
+            <h3>Email</h3>
+            <p><a href="mailto:info@elwarike.it">info@elwarike.it</a></p>
+          </div>
+          <div class="contact-block">
+            <h3>Orari di apertura</h3>
+            <p>
+              Martedì – Domenica<br>
+              Pranzo · 12:00 – 15:00<br>
+              Cena · 19:00 – 23:30<br>
+              <em>Lunedì chiuso</em>
+            </p>
+          </div>
+          <div class="contact-block">
+            <h3>Come arrivare</h3>
+            <p>
+              Quartiere Cenisia, a pochi minuti dalla stazione di Porta Susa.<br>
+              Bus 4, 33 · Metro Racconigi.<br>
+              Parcheggio in strada nelle vicinanze.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <form class="form" id="reservation-form" novalidate>
+            <h2>Prenota un tavolo</h2>
+            <p class="form-sub">Compilate il modulo, vi confermeremo la prenotazione al più presto.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="nome">Nome e cognome</label>
+                <input id="nome" name="nome" type="text" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="telefono">Telefono</label>
+                <input id="telefono" name="telefono" type="tel" required autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="data">Data</label>
+                <input id="data" name="data" type="date" required>
+              </div>
+              <div class="field">
+                <label for="ora">Ora</label>
+                <input id="ora" name="ora" type="time" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="persone">Persone</label>
+                <select id="persone" name="persone" required>
+                  <option value="">Seleziona</option>
+                  <option>1 persona</option>
+                  <option>2 persone</option>
+                  <option>3 persone</option>
+                  <option>4 persone</option>
+                  <option>5 persone</option>
+                  <option>6 persone</option>
+                  <option>7 persone</option>
+                  <option>8+ persone (vi richiameremo)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="servizio">Servizio</label>
+                <select id="servizio" name="servizio" required>
+                  <option value="">Seleziona</option>
+                  <option>Pranzo</option>
+                  <option>Cena</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="note">Note (allergie, occasioni speciali...)</label>
+              <textarea id="note" name="note"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Invia richiesta</button>
+
+            <div class="form-success">
+              Grazie! Abbiamo ricevuto la vostra richiesta. Vi contatteremo a breve per confermare la prenotazione.
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps?q=Via+Fr%C3%A9jus+52b,+10139+Torino+TO,+Italy&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mappa di El Warike, Via Fréjus 52b, Torino"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">El Warike</span>
+        <p class="footer-tag">Ristorante Peruviano · Torino</p>
+        <p>Un rifugio peruviano in Via Fréjus, dove la tradizione di Lima incontra il calore di Torino.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.87v-6.99h-2.5V12h2.5V9.8c0-2.47 1.47-3.83 3.72-3.83 1.08 0 2.21.19 2.21.19v2.43h-1.25c-1.23 0-1.61.76-1.61 1.54V12h2.75l-.44 2.88h-2.31v6.99A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="TripAdvisor"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="7" cy="12" r="2.5"/><circle cx="17" cy="12" r="2.5"/><path d="M12 6c-3 0-5.5 1-7 3h14c-1.5-2-4-3-7-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Esplora</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menù</a></li>
+          <li><a href="about.html">La nostra storia</a></li>
+          <li><a href="gallery.html">Galleria</a></li>
+          <li><a href="contact.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <p>Via Fréjus 52b<br>10139 Torino (TO)</p>
+        <p><a href="tel:+393204297014">+39 320 429 7014</a><br><a href="mailto:info@elwarike.it">info@elwarike.it</a></p>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <p>Martedì – Domenica<br>12:00 – 15:00<br>19:00 – 23:30</p>
+        <p><em>Lunedì chiuso</em></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 El Warike Ristorante Peruviano · P.IVA 00000000000</span>
+      <span>Fatto con ❤ a Torino</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

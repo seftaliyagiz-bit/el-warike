@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#f5d27a"/>
+      <stop offset="100%" stop-color="#a14b6e"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g2)"/>
+  <!-- Pisco sour glass -->
+  <g transform="translate(200 250)">
+    <!-- Glass (coupe) -->
+    <path d="M-80 -80 L80 -80 Q60 0 0 30 Q-60 0 -80 -80 Z" fill="#fbf5eb" opacity="0.5" stroke="#fbf5eb" stroke-width="2"/>
+    <!-- Foam -->
+    <ellipse cx="0" cy="-75" rx="74" ry="14" fill="#fffaf2"/>
+    <ellipse cx="-20" cy="-78" rx="20" ry="10" fill="#fffaf2"/>
+    <ellipse cx="20" cy="-78" rx="20" ry="10" fill="#fffaf2"/>
+    <!-- Liquid -->
+    <path d="M-72 -60 L72 -60 Q55 -10 0 18 Q-55 -10 -72 -60 Z" fill="#f5e090" opacity="0.85"/>
+    <!-- Bitters drops -->
+    <circle cx="-20" cy="-75" r="2.5" fill="#5a2c0e"/>
+    <circle cx="10" cy="-78" r="2.5" fill="#5a2c0e"/>
+    <circle cx="25" cy="-72" r="2" fill="#5a2c0e"/>
+    <!-- Stem -->
+    <rect x="-2" y="30" width="4" height="50" fill="#fbf5eb" opacity="0.6"/>
+    <ellipse cx="0" cy="85" rx="40" ry="6" fill="#fbf5eb" opacity="0.6"/>
+  </g>
+  <!-- Lime wedge -->
+  <g transform="translate(310 180) rotate(20)">
+    <path d="M0 0 A20 20 0 0 1 20 17 L0 17 Z" fill="#c8de7a"/>
+  </g>
+</svg>

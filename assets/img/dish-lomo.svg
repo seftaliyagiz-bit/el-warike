@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgL" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3e2723"/>
+      <stop offset="100%" stop-color="#1f120e"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgL)"/>
+  <!-- Plate -->
+  <ellipse cx="200" cy="170" rx="150" ry="95" fill="#fffaf2" opacity="0.95"/>
+  <ellipse cx="200" cy="170" rx="125" ry="78" fill="#f0e2c8"/>
+  <!-- Rice mound (left) -->
+  <ellipse cx="135" cy="180" rx="48" ry="28" fill="#fbf5eb"/>
+  <g fill="#e8d9b5" opacity="0.6">
+    <ellipse cx="120" cy="172" rx="3" ry="1.5"/>
+    <ellipse cx="135" cy="170" rx="3" ry="1.5"/>
+    <ellipse cx="150" cy="174" rx="3" ry="1.5"/>
+    <ellipse cx="125" cy="184" rx="3" ry="1.5"/>
+    <ellipse cx="145" cy="188" rx="3" ry="1.5"/>
+  </g>
+  <!-- Beef strips -->
+  <g fill="#6b3010" stroke="#3a1607" stroke-width="1">
+    <path d="M195 150 Q230 145 255 155 Q258 165 250 170 Q220 168 195 162 Z"/>
+    <path d="M205 178 Q245 175 270 182 Q268 192 255 195 Q220 192 205 188 Z"/>
+    <path d="M188 198 Q225 198 250 205 Q240 213 215 213 Q195 208 188 205 Z"/>
+  </g>
+  <!-- Onion strips -->
+  <g fill="#fffaf2" stroke="#d9c69c" stroke-width="0.6">
+    <path d="M200 160 Q230 158 252 165" fill="none" stroke-width="1.5"/>
+    <path d="M210 188 Q240 187 265 192" fill="none" stroke-width="1.5"/>
+    <path d="M195 200 Q225 200 245 207" fill="none" stroke-width="1.5"/>
+  </g>
+  <!-- Tomato wedges -->
+  <g fill="#c44536" stroke="#7a2a1d" stroke-width="0.8">
+    <path d="M225 165 L240 168 L235 175 Z"/>
+    <path d="M245 190 L260 192 L252 200 Z"/>
+  </g>
+  <!-- French fries (mixed in) -->
+  <g fill="#d9a441" stroke="#a87826" stroke-width="0.8">
+    <rect x="230" y="152" width="22" height="5" rx="1" transform="rotate(-15 241 154)"/>
+    <rect x="250" y="170" width="24" height="5" rx="1" transform="rotate(20 262 172)"/>
+    <rect x="220" y="200" width="22" height="5" rx="1" transform="rotate(-8 231 202)"/>
+    <rect x="255" y="205" width="22" height="5" rx="1" transform="rotate(15 266 207)"/>
+    <rect x="200" y="215" width="22" height="5" rx="1" transform="rotate(-12 211 217)"/>
+  </g>
+  <!-- Garnish parsley -->
+  <g fill="#6b7e54">
+    <circle cx="220" cy="155" r="2"/>
+    <circle cx="245" cy="170" r="2"/>
+    <circle cx="225" cy="195" r="2"/>
+  </g>
+</svg>

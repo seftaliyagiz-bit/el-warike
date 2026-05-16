@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g4" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#8e5a30"/>
+      <stop offset="100%" stop-color="#1f120e"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g4)"/>
+  <!-- Suspiro a la limeña -->
+  <g transform="translate(200 220)">
+    <!-- Glass -->
+    <path d="M-80 -80 L80 -80 L70 60 L-70 60 Z" fill="#fbf5eb" opacity="0.4" stroke="#fbf5eb" stroke-width="2"/>
+    <!-- Dulce de leche layer -->
+    <path d="M-78 -20 L78 -20 L70 60 L-70 60 Z" fill="#a87826"/>
+    <path d="M-78 -20 L78 -20 L74 0 L-74 0 Z" fill="#c89766"/>
+    <!-- Meringue swirl -->
+    <ellipse cx="0" cy="-25" rx="70" ry="14" fill="#fffaf2"/>
+    <path d="M-60 -25 Q-40 -65 -10 -45 Q10 -75 40 -45 Q60 -55 60 -25 Z" fill="#fffaf2"/>
+    <path d="M-40 -50 Q-20 -70 0 -55" fill="none" stroke="#f3e0bf" stroke-width="2"/>
+    <!-- Cinnamon dust -->
+    <g fill="#5a2c0e">
+      <circle cx="-30" cy="-55" r="1"/>
+      <circle cx="-10" cy="-65" r="1"/>
+      <circle cx="15" cy="-58" r="1"/>
+      <circle cx="35" cy="-50" r="1"/>
+    </g>
+  </g>
+</svg>

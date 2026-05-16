@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g5" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#c89766"/>
+      <stop offset="100%" stop-color="#3e2723"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g5)"/>
+  <!-- Aji de gallina -->
+  <g transform="translate(200 220)">
+    <!-- Plate -->
+    <ellipse cx="0" cy="0" rx="140" ry="80" fill="#fffaf2"/>
+    <ellipse cx="0" cy="0" rx="115" ry="62" fill="#f6e7c8"/>
+    <!-- Yellow chicken sauce -->
+    <ellipse cx="-20" cy="0" rx="80" ry="40" fill="#d9a441"/>
+    <ellipse cx="-25" cy="-5" rx="60" ry="28" fill="#f0c050" opacity="0.7"/>
+    <!-- Chicken shreds -->
+    <g fill="#fffaf2" stroke="#a87826" stroke-width="0.8">
+      <ellipse cx="-30" cy="-5" rx="14" ry="3"/>
+      <ellipse cx="0" cy="0" rx="14" ry="3"/>
+      <ellipse cx="-15" cy="10" rx="14" ry="3"/>
+      <ellipse cx="-45" cy="5" rx="12" ry="3"/>
+    </g>
+    <!-- Rice on side -->
+    <ellipse cx="60" cy="0" rx="40" ry="28" fill="#fbf5eb"/>
+    <g fill="#e8d9b5" opacity="0.6">
+      <ellipse cx="50" cy="-10" rx="3" ry="1.5"/>
+      <ellipse cx="65" cy="-5" rx="3" ry="1.5"/>
+      <ellipse cx="55" cy="5" rx="3" ry="1.5"/>
+      <ellipse cx="70" cy="10" rx="3" ry="1.5"/>
+    </g>
+    <!-- Olive halves -->
+    <ellipse cx="-40" cy="-10" rx="6" ry="4" fill="#3e2723"/>
+    <ellipse cx="-10" cy="15" rx="6" ry="4" fill="#3e2723"/>
+    <!-- Boiled egg slice -->
+    <circle cx="20" cy="-15" r="10" fill="#fffaf2" stroke="#e0c896" stroke-width="1"/>
+    <circle cx="20" cy="-15" r="5" fill="#f5d27a"/>
+  </g>
+</svg>

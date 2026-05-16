@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgC" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#f6e2c8"/>
+      <stop offset="100%" stop-color="#d6b683"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgC)"/>
+  <!-- Wood plank -->
+  <g opacity="0.18">
+    <line x1="0" y1="80" x2="400" y2="80" stroke="#3e2723" stroke-width="0.8"/>
+    <line x1="0" y1="160" x2="400" y2="160" stroke="#3e2723" stroke-width="0.8"/>
+    <line x1="0" y1="240" x2="400" y2="240" stroke="#3e2723" stroke-width="0.8"/>
+  </g>
+  <!-- Plate -->
+  <ellipse cx="200" cy="170" rx="140" ry="90" fill="#fffaf2" stroke="#c4a07a" stroke-width="2"/>
+  <ellipse cx="200" cy="170" rx="115" ry="72" fill="#fef3e2"/>
+  <!-- Lime juice -->
+  <ellipse cx="200" cy="172" rx="100" ry="60" fill="#eef3c8" opacity="0.75"/>
+  <!-- Fish cubes -->
+  <g fill="#fffaf2" stroke="#c4a07a" stroke-width="1">
+    <rect x="160" y="150" width="20" height="18" rx="2"/>
+    <rect x="190" y="160" width="22" height="18" rx="2"/>
+    <rect x="220" y="148" width="20" height="20" rx="2"/>
+    <rect x="175" y="178" width="22" height="18" rx="2" transform="rotate(8 186 187)"/>
+    <rect x="208" y="180" width="20" height="18" rx="2" transform="rotate(-6 218 189)"/>
+  </g>
+  <!-- Red onion slivers -->
+  <g fill="#a14b6e" opacity="0.85">
+    <path d="M150 145 Q160 140 170 148 Q160 152 150 148 Z"/>
+    <path d="M230 175 Q245 168 255 178 Q244 184 230 180 Z"/>
+    <path d="M185 200 Q200 196 212 204 Q200 208 185 204 Z"/>
+    <path d="M148 180 Q160 178 170 184 Q160 188 148 184 Z"/>
+  </g>
+  <!-- Cilantro -->
+  <g fill="#6b7e54">
+    <circle cx="170" cy="160" r="2"/>
+    <circle cx="200" cy="155" r="2"/>
+    <circle cx="225" cy="170" r="2"/>
+    <circle cx="195" cy="190" r="2"/>
+    <circle cx="160" cy="195" r="2"/>
+  </g>
+  <!-- Aji rocoto -->
+  <g fill="#c44536">
+    <ellipse cx="155" cy="172" rx="6" ry="3"/>
+    <ellipse cx="240" cy="160" rx="6" ry="3"/>
+    <ellipse cx="215" cy="200" rx="5" ry="3"/>
+  </g>
+  <!-- Lime wedge -->
+  <g transform="translate(285 130)">
+    <path d="M0 0 A30 30 0 0 1 30 26 L0 26 Z" fill="#c8de7a" stroke="#9aa84a" stroke-width="1.2"/>
+    <g stroke="#fffaf2" stroke-width="0.8" opacity="0.7">
+      <line x1="3" y1="14" x2="22" y2="14"/>
+      <line x1="6" y1="6" x2="22" y2="20"/>
+      <line x1="6" y1="22" x2="22" y2="8"/>
+    </g>
+  </g>
+  <!-- Sweet potato slice -->
+  <g transform="translate(110 200)">
+    <ellipse cx="0" cy="0" rx="22" ry="14" fill="#d9a441" stroke="#a87826" stroke-width="1.2"/>
+    <ellipse cx="0" cy="0" rx="14" ry="8" fill="#e6b85e"/>
+  </g>
+  <!-- Choclo (corn) kernels -->
+  <g transform="translate(290 215)" fill="#f1de8a" stroke="#b9a04a" stroke-width="0.7">
+    <circle cx="0" cy="0" r="4"/>
+    <circle cx="9" cy="-1" r="4"/>
+    <circle cx="-9" cy="1" r="4"/>
+    <circle cx="4" cy="8" r="4"/>
+    <circle cx="-5" cy="8" r="4"/>
+  </g>
+</svg>

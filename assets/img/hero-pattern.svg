@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <pattern id="andes" x="0" y="0" width="240" height="240" patternUnits="userSpaceOnUse">
+      <g stroke="#fbf5eb" stroke-width="1.2" fill="none" stroke-linecap="square">
+        <!-- Stepped diamond (Andean motif) -->
+        <path d="M120 30 L150 60 L150 90 L180 90 L180 120 L210 120
+                 L210 150 L180 150 L180 180 L150 180 L150 210 L120 210
+                 L90 210 L90 180 L60 180 L60 150 L30 150
+                 L30 120 L60 120 L60 90 L90 90 L90 60 Z"/>
+        <!-- Inner echo -->
+        <path d="M120 60 L150 90 L150 120 L120 120 L90 120 L90 90 Z"/>
+        <path d="M120 120 L150 150 L120 180 L90 150 Z"/>
+        <!-- Dots -->
+        <circle cx="120" cy="90" r="2" fill="#fbf5eb"/>
+        <circle cx="120" cy="150" r="2" fill="#fbf5eb"/>
+        <circle cx="60" cy="60" r="2" fill="#fbf5eb"/>
+        <circle cx="180" cy="60" r="2" fill="#fbf5eb"/>
+        <circle cx="60" cy="200" r="2" fill="#fbf5eb"/>
+        <circle cx="180" cy="200" r="2" fill="#fbf5eb"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#andes)"/>
+</svg>
